@@ -38,6 +38,7 @@
       "name": "Dub de Romaria",
       "byArtist": {"@id": "https://osinobanda.github.io/#banda"},
       "numTracks": 8,
+      "sameAs": ["https://open.spotify.com/album/0lVwMRASpGWrJCCtenPFPc", "https://music.youtube.com/playlist?list=OLAK5uy_mhnuslnEWyZ1lkaDI1aQ2ET4T_gigiszw", "https://www.deezer.com/album/1173978342", "https://music.apple.com/br/album/dub-de-romaria/6849727797"],
       "datePublished": "2026-12",
       "track": {
         "@type": "ItemList",
@@ -75,6 +76,9 @@ h1{font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:800;font-si
 .ouvir{display:inline-block;margin-top:34px;font-family:"Big Shoulders Text",sans-serif;font-weight:700;font-size:20px;letter-spacing:1.5px;text-transform:uppercase;
   border:1.5px solid var(--cal);padding:12px 28px;border-radius:2px;text-decoration:none}
 .ouvir:hover{background:var(--cal);color:var(--bg)}
+.botoes{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:34px}
+.botoes .ouvir{margin-top:0}
+.ouvir-2{border-color:rgba(237,230,214,.35)}
 section{padding:80px 0;border-top:1px solid var(--line)}
 h2{font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:800;font-size:46px;line-height:1;letter-spacing:.5px;margin-bottom:28px}
 .kicker{font-family:"Big Shoulders Text",sans-serif;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;font-size:15px;color:var(--muted);margin-bottom:10px}
@@ -100,7 +104,10 @@ footer{padding:50px 0 70px;border-top:1px solid var(--line);color:var(--muted);f
     <img src="logo.png" alt="Logo d'O Sino: um sino visto de baixo, com as ondas do som em volta" width="150" height="150">
     <h1>O Sino</h1>
     <p class="lema">Dub, rap e Evangelho de rua.<br>Quem tem ouvidos, ouça <span>(Mc 4,9)</span>.</p>
-    <a class="ouvir" href="#album">Ouvir Dub de Romaria</a>
+    <div class="botoes">
+      <a class="ouvir" href="https://open.spotify.com/album/0lVwMRASpGWrJCCtenPFPc" data-ouvir>Ouvir Dub de Romaria</a>
+      <a class="ouvir ouvir-2" href="https://www.youtube.com/@osinobanda" target="_blank" rel="noopener">Vídeos no YouTube</a>
+    </div>
   </div>
 </header>
 
@@ -131,7 +138,8 @@ footer{padding:50px 0 70px;border-top:1px solid var(--line);color:var(--muted);f
       <li><span class="titulo">Virei a Casa</span><span class="ref">Lc 15,11-32</span></li>
     </ol>
     <div class="redes" style="margin-top:34px">
-      <a href="https://www.youtube.com/@osinobanda" rel="me noopener" target="_blank">Ouvir no YouTube</a>
+      <a href="https://open.spotify.com/album/0lVwMRASpGWrJCCtenPFPc" data-ouvir>Ouvir o álbum</a>
+      <a href="https://www.youtube.com/@osinobanda" rel="me noopener" target="_blank">Vídeos no YouTube</a>
     </div>
   </div>
 </section>
@@ -153,5 +161,6 @@ footer{padding:50px 0 70px;border-top:1px solid var(--line);color:var(--muted);f
 <footer>
   <div class="wrap">O Sino · Dub de Romaria · Espírito Santo</div>
 </footer>
+<script src="players.js" defer></script>
 </body>
 </html>
