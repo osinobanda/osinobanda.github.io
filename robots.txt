@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://osinobanda.github.io/sitemap.xml
